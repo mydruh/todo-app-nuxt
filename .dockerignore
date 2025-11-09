@@ -1,0 +1,9 @@
+node_modules
+.nuxt
+.output
+dist
+npm-debug.log
+.DS_Store
+.vscode
+.env
+# package-lock.json should NOT be ignored here so that it can be copied into the image when present
